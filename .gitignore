@@ -1,0 +1,15 @@
+# Datasets
+data/
+
+# Original exercise notebooks
+dl-exercises/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
