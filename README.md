@@ -1,9 +1,9 @@
 
 # Deep Learning
 
-This repository contains practical exercises and implementations from the Deep Learning course at the University of Göttingen.
+This repository contains practical exercises and implementations from the Deep Learning course at the University of Göttingen, completed as part of my B.Sc. in Mathematical Data Science.
 
-The notebooks cover deep learning concepts and their implementation in Python.
+The notebooks explore fundamental and advanced deep learning concepts, focusing on neural network architectures, model training, regularization, and optimization using Python and PyTorch.
 
 ## Technologies
 
@@ -12,12 +12,27 @@ The notebooks cover deep learning concepts and their implementation in Python.
 - NumPy
 - Matplotlib
 - PyTorch
+- Torchvision
+- NVIDIA CUDA
 
 ## Exercises
 
-The exercises will be added progressively as the notebooks are revised and completed.
+| No. | Notebook | Topics |
+| --- | --- | --- |
+| 01 | [PyTorch Basics & MNIST](01_pytorch_basics_mnist.ipynb) | PyTorch fundamentals, tensors, neural networks, MNIST classification |
+| 02 | [CIFAR-10, MLPs & Regularization](02_cifar10_mlp_regularization.ipynb) | Multilayer perceptrons, image classification, regularization |
+| 03 | [CNNs, ResNets & Learning Rate Scheduling](03_cnns_resnets_lr_scheduling.ipynb) | Convolutional neural networks, residual networks, learning rate scheduling |
+
+Additional exercises will be added progressively.
+
+## Repository Structure
+
+- Jupyter notebooks containing implementations, explanations, experiments, and visualizations.
+- `utils.py`: Auxiliary functions used in the notebooks.
 
 ## Notes
 
-The original exercise materials and datasets are not included in this repository.
+The notebooks have been revised for documentation and portfolio purposes.
+
+The original exercise notebooks and local datasets are not included in this repository.
 
